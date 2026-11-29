@@ -1,0 +1,6 @@
+.gradle/
+build/
+**/build/
+gradle/wrapper/
+fastlane/
+graphify-out/
